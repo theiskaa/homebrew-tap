@@ -1,25 +1,25 @@
 class Hedos < Formula
   desc "Discover, install, and serve the local models already on your machine."
   homepage "https://hedos.ai"
-  version "1.6.1"
+  version "1.6.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/theiskaa/hedos/releases/download/v1.6.1/hedos-aarch64-apple-darwin.tar.xz"
-      sha256 "82efa410c9cefbc6ea3afbd081d6bd36c8d79b03ad20fa34e09ba424c1c27ad1"
+      url "https://github.com/theiskaa/hedos/releases/download/v1.6.2/hedos-aarch64-apple-darwin.tar.xz"
+      sha256 "1074b57d69b1b18677658939167307410cf384737be24b616ae979570ed2a2af"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/theiskaa/hedos/releases/download/v1.6.1/hedos-x86_64-apple-darwin.tar.xz"
-      sha256 "7018063bec4abcda742183cdb09fb58a46d9bd6a2441599576dd7b8784cd4d57"
+      url "https://github.com/theiskaa/hedos/releases/download/v1.6.2/hedos-x86_64-apple-darwin.tar.xz"
+      sha256 "3bb6eab2b02f21e650e2d3e2ef8f68bd8525ab3a768b129bc530bfb53dae522e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/theiskaa/hedos/releases/download/v1.6.1/hedos-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "22f2fce1ca54a4179aaece13a91a1e0d17c31bd96b260347d9cae6d0778f052c"
+      url "https://github.com/theiskaa/hedos/releases/download/v1.6.2/hedos-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bbde31feea536973538f057f9696a56642bc5e668471a38a98158038a2e4afd4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/theiskaa/hedos/releases/download/v1.6.1/hedos-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "14efc11708724282cf72a5aab2ccf6e019cad656f5413d0adce3a1d9f3d2d81f"
+      url "https://github.com/theiskaa/hedos/releases/download/v1.6.2/hedos-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1e174c75267fb120434ad34f22aae383b78093aab66ef3e1ecbd6a88c603dca5"
     end
   end
   license "MIT"
