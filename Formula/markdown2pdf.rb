@@ -1,25 +1,25 @@
 class Markdown2pdf < Formula
   desc "Create PDF with Markdown files (a md to pdf transpiler)"
   homepage "https://github.com/theiskaa/markdown2pdf"
-  version "1.6.2"
+  version "1.6.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.2/markdown2pdf-aarch64-apple-darwin.tar.xz"
-      sha256 "77a7e2e7decad1f59a6a86b3b3ab7b2cd5a8332dab33d479245a6af8afebd169"
+      url "https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.3/markdown2pdf-aarch64-apple-darwin.tar.xz"
+      sha256 "8c92259c996ab47c003a05dae33068c5932f0351852639979a39a25090dd7da5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.2/markdown2pdf-x86_64-apple-darwin.tar.xz"
-      sha256 "faa7241a8e54fb74fd3b5069749aea2b6383f2d4ddb833fa08630db1bb83ff25"
+      url "https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.3/markdown2pdf-x86_64-apple-darwin.tar.xz"
+      sha256 "09ed0c22b42560587a0b70348d6ab89f3c79eafa545c5498d57db465b44c2045"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.2/markdown2pdf-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "101d54911d83096709e5abecde0557c2bee2e4644cded7aa8a7292007a52a6ee"
+      url "https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.3/markdown2pdf-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8333f2f9289bbb1429a042bc85b236b5b7bd3f61b726fced724d271af14d5a74"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.2/markdown2pdf-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ab7fe0e38cfc1fcf8637b18da01f49097c9c99f20c4dac08bb014f16be150de4"
+      url "https://github.com/theiskaa/markdown2pdf/releases/download/v1.6.3/markdown2pdf-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "68797724f47428e3d890e8408d6262024f3e8e2e059f08817e97f1cd9c69ced5"
     end
   end
   license "MIT"
